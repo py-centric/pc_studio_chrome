@@ -1,0 +1,47 @@
+/* Shared Studio Chrome Utilities (Tri-Theme, Calm Mode, 90-95% Viewport) */
+
+:root {
+  --pc-studio-max-width: 96vw;
+  --pc-warn-amber: #f59e0b;
+  --pc-warn-red: #ef4444;
+  --pc-warn-ok: #10b981;
+}
+
+.pc-studio-viewport {
+  width: 100%;
+  max-width: min(96%, 2400px);
+  margin-left: auto;
+  margin-right: auto;
+}
+
+@keyframes pc-constraint-pulse {
+  0%, 100% {
+    box-shadow: 0 0 0 0 rgba(239, 68, 68, 0.35);
+  }
+  50% {
+    box-shadow: 0 0 0 6px rgba(239, 68, 68, 0);
+  }
+}
+
+.pc-constraint-exceeded {
+  border-color: var(--pc-warn-red) !important;
+  animation: pc-constraint-pulse 2s infinite;
+}
+
+.pc-constraint-near-limit {
+  border-color: var(--pc-warn-amber) !important;
+}
+
+html[data-calm="true"],
+html[data-calm="true"] *,
+html[data-calm="true"] *::before,
+html[data-calm="true"] *::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.01ms !important;
+  scroll-behavior: auto !important;
+}
+
+html[data-calm="true"] {
+  filter: saturate(0.75) contrast(0.95);
+}

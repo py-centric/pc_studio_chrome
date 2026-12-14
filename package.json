@@ -1,0 +1,21 @@
+{
+  "name": "@pycentric/studio-chrome",
+  "version": "0.1.0",
+  "description": "Lightweight shared Studio chrome primitives: Tri-Theme + Calm Mode persistence, 90-95% desktop viewport layout helpers, sovereign AI advisor ports, and canonical cloud & Step Functions resource-constraint validation.",
+  "type": "module",
+  "license": "MIT",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "exports": {
+    ".": "./src/index.ts",
+    "./styles.css": "./src/studio-chrome.css"
+  },
+  "scripts": {
+    "test": "bun test",
+    "typecheck": "bunx tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.2.0",
+    "typescript": "^5.8.3"
+  }
+}

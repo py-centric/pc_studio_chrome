@@ -1,0 +1,18 @@
+# PyCentric Workspace Configuration (ADR-L0-CLI-01)
+schema_version = "1.0.0"
+
+[project]
+name = "pc_studio_chrome"
+version = "0.1.0"
+layer = "L1"
+engagement_tier = "internal"
+license_posture = "osi-permissive"
+license = "MIT"
+visibility = "public"
+allow_forking = true
+kind = "library"
+description = "Lightweight shared chrome, Calm Mode, viewport helpers, sovereign AI port, and cloud/Step Functions resource-constraint engine for Google AI Studio-originated web workbenches."
+
+[ai]
+free_models_allowed = true
+model_policy_note = "FOSS (MIT); external free models allowed"
